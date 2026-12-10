@@ -1,0 +1,23 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+# ผลลัพธ์ของ pipeline สร้างใหม่ได้ ไม่ต้อง commit
+data/raw/*
+data/staging/*
+data/output/*
+!data/raw/.gitkeep
+!data/staging/.gitkeep
+!data/output/.gitkeep
+
+# กันไฟล์ข้อมูลต้นฉบับไม่ให้หลุดขึ้น GitHub
+data/source/*.csv
+docs/architecture.md
+docs/runbook.md
+
+# กันไฟล์ขยะ Windows และไฟล์สำรอง
+Thumbs.db
+*_bk.*
